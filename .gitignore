@@ -1,0 +1,12 @@
+__pycache__/
+__pycache__/*
+
+.DS_Store/*
+.DS_Store/
+.DS_Store
+
+
+datasets/JTH/candidates.csv
+datasets/JTH/jobs.csv
+datasets/JTH/applications.csv
+
